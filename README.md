@@ -1,0 +1,49 @@
+# Los que nadie reclama
+
+**Aventura gráfica de terror lovecraftiano para Amstrad PCW 8512**
+(C) H.P. Studios 2026 · Un juego de GUSPAN
+
+![Carátula](imagenes/caratula.png)
+
+Nueva York, otoño de 1936. El doctor Daniel Hart, recién licenciado en la Universidad de Miskatonic, empieza su primer día en el hospital de beneficencia de Saint Jude. En la Sala B los pacientes mueren uno tras otro desde que el doctor Nefrén, llegado de El Cairo, les receta su tónico. Y como nadie reclama sus cuerpos, nadie pregunta adónde van.
+
+## Tráiler
+
+- [Tráiler (1:29)](trailer/Trailer.mp4)
+- [Tráiler corto para redes (0:32)](trailer/Trailer_corto.mp4)
+
+## Pantallas
+
+| | |
+|---|---|
+| ![Saint Jude](imagenes/calle.png) | ![El doctor Nefrén](imagenes/nefren.png) |
+| ![La Sala B](imagenes/salab.png) | ![Bajo el hospital](imagenes/santuario.png) |
+
+## Cómo jugar
+
+**Ordenador:** Amstrad PCW 8512 (o PCW 8256 ampliado a 512 KB), o un emulador como CP/M Box.
+
+**Discos** (carpeta [`discos/`](discos/), o todo junto en [`LosQueNadieReclama.zip`](LosQueNadieReclama.zip)):
+
+| Archivo | Disco |
+|---|---|
+| `SaintJudeComic.dsk` | Disco 1, cara A (arranque) |
+| `SaintJudeComic_1B.dsk` | Disco 1, cara B |
+| `SaintJudeComic_2A.dsk` | Disco 2, cara A |
+| `SaintJudeComic_2B.dsk` | Disco 2, cara B |
+
+**Carga:** inserta el disco 1, cara A y enciende el ordenador (o pulsa SHIFT + EXTRA + EXIT). No hace falta CP/M. El juego pide las demás caras cuando hacen falta: cambia el disco y pulsa una tecla.
+
+**Teclas:** 1-9 eligen el verbo (Abrir, Cerrar, Coger, Mirar, Hablar con, Usar, Dar, Empujar, Tirar de), los cursores mueven el puntero y ESPACIO actúa o pasa los textos. Admite ratón AMX y sonido DK'Tronics (sin él, suena el altavoz del PCW).
+
+Cuida tu cordura: si se acaba, la partida termina.
+
+## Para imprimir
+
+En [`imprimir/`](imprimir/): el manual (A5), las etiquetas de los discos de 3" (A4, 70 × 40 mm) y la carátula (A5). Imprímelos al 100 %.
+
+## Créditos
+
+Idea, guion, gráficos y programación: GUSPAN (H.P. Studios). Hecho con PCW Estudio y PCW_BASE, ensamblado con Pasmo. Inspirado en los mitos de H. P. Lovecraft.
+
+Si usas este juego o alguna parte de él, cita a su autor. Contacto: Gustavo@com-3.es
