@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/79224718-d2c4-4ee0-9e69-c03146e83904
+
 # Los que nadie reclama
 
 **Aventura gráfica de terror lovecraftiano para Amstrad PCW 8512**
