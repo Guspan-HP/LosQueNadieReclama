@@ -9,6 +9,8 @@ https://github.com/user-attachments/assets/79224718-d2c4-4ee0-9e69-c03146e83904
 
 ![Carátula](imagenes/caratula.png)
 
+> 🇬🇧 **English version: [The Unclaimed Dead](english/)** — disks, manual, labels, cover and trailers in English.
+
 Nueva York, otoño de 1936. El doctor Daniel Hart, recién licenciado en la Universidad de Miskatonic, empieza su primer día en el hospital de beneficencia de Saint Jude. En la Sala B los pacientes mueren uno tras otro desde que el doctor Nefrén, llegado de El Cairo, les receta su tónico. Y como nadie reclama sus cuerpos, nadie pregunta adónde van.
 
 ## Tráiler
@@ -51,3 +53,7 @@ En [`imprimir/`](imprimir/): el manual (A5), las etiquetas de los discos de 3" (
 Idea, guion, gráficos y programación: GUSPAN (H.P. Studios). Hecho con PCW Estudio y PCW_BASE, ensamblado con Pasmo. Inspirado en los mitos de H. P. Lovecraft.
 
 Si usas este juego o alguna parte de él, cita a su autor. Contacto: Gustavo@com-3.es
+
+## English version
+
+**[The Unclaimed Dead](english/)**: the whole game translated into English, with its own disks, manual, disk labels, box cover and trailers ([download everything](english/TheUnclaimedDead.zip)).
