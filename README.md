@@ -10,6 +10,10 @@ https://github.com/user-attachments/assets/79224718-d2c4-4ee0-9e69-c03146e83904
 ![Carátula](imagenes/caratula.png)
 
 > 🇬🇧 **English version: [The Unclaimed Dead](english/)** — disks, manual, labels, cover and trailers in English.
+>
+> 🇫🇷 **Version française : [Ceux que personne ne réclame](french/)** — disquettes, manuel, étiquettes, jaquette et bandes-annonces.
+>
+> 🇩🇪 **Deutsche Version: [Die Unbeanspruchten](german/)** — Disketten, Anleitung, Etiketten, Cover und Trailer.
 
 Nueva York, otoño de 1936. El doctor Daniel Hart, recién licenciado en la Universidad de Miskatonic, empieza su primer día en el hospital de beneficencia de Saint Jude. En la Sala B los pacientes mueren uno tras otro desde que el doctor Nefrén, llegado de El Cairo, les receta su tónico. Y como nadie reclama sus cuerpos, nadie pregunta adónde van.
 
@@ -57,3 +61,11 @@ Si usas este juego o alguna parte de él, cita a su autor. Contacto: Gustavo@com
 ## English version
 
 **[The Unclaimed Dead](english/)**: the whole game translated into English, with its own disks, manual, disk labels, box cover and trailers ([download everything](english/TheUnclaimedDead.zip)).
+
+## Version française
+
+**[Ceux que personne ne réclame](french/)** : tout le jeu traduit en français, avec ses disquettes, son manuel, ses étiquettes, sa jaquette et ses bandes-annonces ([tout télécharger](french/CeuxQuePersonneNeReclame.zip)).
+
+## Deutsche Version
+
+**[Die Unbeanspruchten](german/)**: das ganze Spiel auf Deutsch, mit eigenen Disketten, Anleitung, Etiketten, Cover und Trailern ([alles herunterladen](german/DieUnbeanspruchten.zip)).
