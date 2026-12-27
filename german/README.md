@@ -36,6 +36,8 @@ New York, Herbst 1936. Doktor Daniel Hart, frisch von der Miskatonic University,
 
 **Tasten:** 1-9 wählen das Verb (Öffne, Schließe, Nimm, Schau an, Rede mit, Benutze, Gib, Drücke, Ziehe), die Cursortasten bewegen den Zeiger, und die LEERTASTE handelt oder überspringt Texte. AMX-Maus und DK'Tronics-Sound werden unterstützt (ohne sie ertönt der PCW-Lautsprecher).
 
+**Speichern:** S speichert in Platz 1, 2 oder 3, L lädt. Gespeichert wird auf Diskette 1, Seite A (liegt eine andere Seite im Laufwerk, verlangt das Spiel sie), die nicht schreibgeschützt sein darf.
+
 Pass auf deinen Verstand auf: Ist er aufgebraucht, ist das Spiel vorbei.
 
 ## Zum Drucken

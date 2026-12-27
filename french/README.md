@@ -36,6 +36,8 @@ New York, automne 1936. Le docteur Daniel Hart, tout juste diplômé de l'univer
 
 **Touches :** 1-9 choisissent le verbe (Ouvrir, Fermer, Prendre, Regarder, Parler à, Utiliser, Donner, Pousser, Tirer), les curseurs déplacent le pointeur et ESPACE agit ou passe les textes. Souris AMX et son DK'Tronics pris en charge (sans elle, le haut-parleur du PCW).
 
+**Sauvegarde :** S sauvegarde dans la case 1, 2 ou 3 et C recharge. Les parties sont enregistrées sur la disquette 1, face A (si une autre face est dans le lecteur, le jeu la demande), qui ne doit pas être protégée en écriture.
+
 Ménagez votre raison : si elle s'épuise, la partie est finie.
 
 ## À imprimer

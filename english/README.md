@@ -36,6 +36,8 @@ New York, autumn 1936. Doctor Daniel Hart, fresh out of Miskatonic University, s
 
 **Keys:** 1-9 choose the verb (Open, Close, Pick up, Look at, Talk to, Use, Give, Push, Pull), the cursor keys move the pointer and SPACE acts or skips the texts. AMX mouse and DK'Tronics sound are supported (without it, the PCW speaker is used).
 
+**Saving:** S saves to slot 1, 2 or 3 and L loads. Games are saved on disk 1, side A (if another side is in the drive, the game asks for it), which must not be write-protected.
+
 Mind your sanity: if it runs out, the game is over.
 
 ## To print

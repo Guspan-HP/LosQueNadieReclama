@@ -46,6 +46,8 @@ Nueva York, otoño de 1936. El doctor Daniel Hart, recién licenciado en la Univ
 
 **Teclas:** 1-9 eligen el verbo (Abrir, Cerrar, Coger, Mirar, Hablar con, Usar, Dar, Empujar, Tirar de), los cursores mueven el puntero y ESPACIO actúa o pasa los textos. Admite ratón AMX y sonido DK'Tronics (sin él, suena el altavoz del PCW).
 
+**Guardar partida:** G guarda en el hueco 1, 2 o 3 y C carga. Las partidas van en el disco 1, cara A (si hay otra cara puesta, el juego la pide), que no debe estar protegido contra escritura.
+
 Cuida tu cordura: si se acaba, la partida termina.
 
 ## Para imprimir
