@@ -41,8 +41,9 @@ Nueva York, otoño de 1936. El doctor Daniel Hart, recién licenciado en la Univ
 | `SaintJudeComic_1B.dsk` | Disco 1, cara B |
 | `SaintJudeComic_2A.dsk` | Disco 2, cara A |
 | `SaintJudeComic_2B.dsk` | Disco 2, cara B |
+| `SaintJudeComic_720K.dsk` | **Las cuatro caras en un solo disco de 720K**: para Gotek, unidad de 3,5" o CP/M Box con la unidad A en CF2DD. No hay que cambiar de disco |
 
-**Carga:** inserta el disco 1, cara A y enciende el ordenador (o pulsa SHIFT + EXTRA + EXIT). No hace falta CP/M. El juego pide las demás caras cuando hacen falta: cambia el disco y pulsa una tecla.
+**Carga:** inserta el disco 1, cara A y enciende el ordenador (o pulsa SHIFT + EXTRA + EXIT). No hace falta CP/M. El juego pide las demás caras cuando hacen falta: cambia el disco y pulsa una tecla. Con el disco de 720K no hay que cambiar nada.
 
 **Teclas:** 1-9 eligen el verbo (Abrir, Cerrar, Coger, Mirar, Hablar con, Usar, Dar, Empujar, Tirar de), los cursores mueven el puntero y ESPACIO actúa o pasa los textos. Admite ratón AMX y sonido DK'Tronics (sin él, suena el altavoz del PCW).
 

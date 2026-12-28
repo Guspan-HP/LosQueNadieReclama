@@ -31,8 +31,9 @@ New York, automne 1936. Le docteur Daniel Hart, tout juste diplômé de l'univer
 | `CeuxQuePersonneNeReclame_1B.dsk` | Disquette 1, face B |
 | `CeuxQuePersonneNeReclame_2A.dsk` | Disquette 2, face A |
 | `CeuxQuePersonneNeReclame_2B.dsk` | Disquette 2, face B |
+| `CeuxQuePersonneNeReclame_720K.dsk` | **Les quatre faces sur une seule disquette de 720K** : pour un Gotek, un lecteur 3,5" ou CP/M Box avec le lecteur A en CF2DD. Plus besoin de changer de disquette |
 
-**Chargement :** insérez la disquette 1, face A et allumez l'ordinateur (ou appuyez sur SHIFT + EXTRA + EXIT). CP/M n'est pas nécessaire. Le jeu demande les autres faces quand il en a besoin : changez la disquette et appuyez sur une touche.
+**Chargement :** insérez la disquette 1, face A et allumez l'ordinateur (ou appuyez sur SHIFT + EXTRA + EXIT). CP/M n'est pas nécessaire. Le jeu demande les autres faces quand il en a besoin : changez la disquette et appuyez sur une touche. Avec la disquette de 720K, rien à changer.
 
 **Touches :** 1-9 choisissent le verbe (Ouvrir, Fermer, Prendre, Regarder, Parler à, Utiliser, Donner, Pousser, Tirer), les curseurs déplacent le pointeur et ESPACE agit ou passe les textes. Souris AMX et son DK'Tronics pris en charge (sans elle, le haut-parleur du PCW).
 

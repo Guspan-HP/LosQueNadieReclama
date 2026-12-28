@@ -31,8 +31,9 @@ New York, autumn 1936. Doctor Daniel Hart, fresh out of Miskatonic University, s
 | `TheUnclaimedDead_1B.dsk` | Disk 1, side B |
 | `TheUnclaimedDead_2A.dsk` | Disk 2, side A |
 | `TheUnclaimedDead_2B.dsk` | Disk 2, side B |
+| `TheUnclaimedDead_720K.dsk` | **All four sides on a single 720K disk**: for a Gotek, a 3.5" drive or CP/M Box with drive A set to CF2DD. No disk swapping |
 
-**Loading:** insert disk 1, side A and switch the computer on (or press SHIFT + EXTRA + EXIT). CP/M is not needed. The game asks for the other sides when it needs them: change the disk and press a key.
+**Loading:** insert disk 1, side A and switch the computer on (or press SHIFT + EXTRA + EXIT). CP/M is not needed. The game asks for the other sides when it needs them: change the disk and press a key. With the 720K disk there is nothing to change.
 
 **Keys:** 1-9 choose the verb (Open, Close, Pick up, Look at, Talk to, Use, Give, Push, Pull), the cursor keys move the pointer and SPACE acts or skips the texts. AMX mouse and DK'Tronics sound are supported (without it, the PCW speaker is used).
 

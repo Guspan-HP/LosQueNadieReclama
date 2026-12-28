@@ -31,8 +31,9 @@ New York, Herbst 1936. Doktor Daniel Hart, frisch von der Miskatonic University,
 | `DieUnbeanspruchten_1B.dsk` | Diskette 1, Seite B |
 | `DieUnbeanspruchten_2A.dsk` | Diskette 2, Seite A |
 | `DieUnbeanspruchten_2B.dsk` | Diskette 2, Seite B |
+| `DieUnbeanspruchten_720K.dsk` | **Alle vier Seiten auf einer 720K-Diskette**: für Gotek, ein 3,5"-Laufwerk oder CP/M Box mit Laufwerk A auf CF2DD. Kein Diskettenwechsel |
 
-**Laden:** Diskette 1, Seite A einlegen und den Computer einschalten (oder SHIFT + EXTRA + EXIT drücken). CP/M wird nicht gebraucht. Das Spiel verlangt die anderen Seiten, wenn es sie braucht: Diskette wechseln und eine Taste drücken.
+**Laden:** Diskette 1, Seite A einlegen und den Computer einschalten (oder SHIFT + EXTRA + EXIT drücken). CP/M wird nicht gebraucht. Das Spiel verlangt die anderen Seiten, wenn es sie braucht: Diskette wechseln und eine Taste drücken. Mit der 720K-Diskette muss nichts gewechselt werden.
 
 **Tasten:** 1-9 wählen das Verb (Öffne, Schließe, Nimm, Schau an, Rede mit, Benutze, Gib, Drücke, Ziehe), die Cursortasten bewegen den Zeiger, und die LEERTASTE handelt oder überspringt Texte. AMX-Maus und DK'Tronics-Sound werden unterstützt (ohne sie ertönt der PCW-Lautsprecher).
 
